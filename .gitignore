@@ -1,0 +1,10 @@
+data/
+models/
+outputs/
+*.pt
+*.joblib
+*.zip
+*.csv
+checkpoints/
+.ipynb_checkpoints/
+__pycache__/
